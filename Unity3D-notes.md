@@ -1,6 +1,6 @@
-### Configuration Unity 5.3
+### Configuration Unity
 
-*Oculus installation for Unity3D*
+*Install Oculus for Unity3D 5.3*
 
 * Download and run [Oculus Runtime for OSX](https://developer.oculus.com/downloads/pc/0.5.0.1-beta/Oculus_Runtime_for_OS_X/)
 
