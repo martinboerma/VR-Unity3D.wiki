@@ -14,7 +14,7 @@
 * The OSIG file can be generated at [OSIG](https://developer.oculus.com/osig/)
 * The Device ID of the phone is needed. I haven't found any apps that provide the correct device ID. I used Unity itself. During the build it addresses the phone and shows an ID. That's the correct ID.
 
-## Unity3D VR config
+## Basic Unity3D VR config
 
-* In Build Settings choose player setting and set VR enabled
-* For Android build set company name
+* In Build Settings choose player settings / other settings and set "Virtual Reality Supported".
+* For Android set a correct build identifier e.g. "com.AppetiteDesign.VR360".
