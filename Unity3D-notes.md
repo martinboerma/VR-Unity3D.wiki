@@ -1,6 +1,6 @@
 ### Configuration
 
-_****_Oculus installation for Unity3D
+****Oculus installation for Unity3D
 * Install [Oculus Runtime for OSX](https://developer.oculus.com/downloads/pc/0.5.0.1-beta/Oculus_Runtime_for_OS_X/)
 * Install Oculus [OVRPlugin](https://developer.oculus.com/documentation/game-engines/latest/concepts/unity-ovrplugin-132/)
 * __Option : The Oculus Utilities Unity Package includes assets, scripts, and sample scenes to assist with development. Install [Oculus Utilities](https://developer.oculus.com/downloads/game-engines/1.3.2/Oculus_Utilities_for_Unity_5/)
